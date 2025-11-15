@@ -32,7 +32,7 @@ QUESTIONS_COLLECTION = 'questions'
 
 # Configuration Groq
 load_dotenv()
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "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"
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 logger.info("Configuration Groq initialisée")
